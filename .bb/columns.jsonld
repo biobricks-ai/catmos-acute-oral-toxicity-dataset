@@ -1,0 +1,38 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "casrn",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number",
+      "dataType": "string"
+    },
+    {
+      "name": "pld50",
+      "@type": "obo:OBI_0001927",
+      "description": "Negative log of the LD50 value (mol/kg)",
+      "unitCode": "mol/kg",
+      "measurementTechnique": "OECD TG 401/423"
+    },
+    {
+      "name": "ghs_class",
+      "description": "GHS Hazard Category for acute oral toxicity",
+      "dataType": "string"
+    },
+    {
+      "name": "database_(concatenate)",
+      "description": "Source database(s) for the record",
+      "dataType": "string"
+    }
+  ]
+}

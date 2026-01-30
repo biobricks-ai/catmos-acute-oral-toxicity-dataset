@@ -1,0 +1,14 @@
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+      - stages/01_download.py
+    outs:
+      - download/LD50_PublicCollectedData.xlsx
+  build:
+    cmd: python stages/02_build.py
+    deps:
+      - stages/02_build.py
+      - download/LD50_PublicCollectedData.xlsx
+    outs:
+      - brick/data.parquet

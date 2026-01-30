@@ -1,0 +1,41 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "catmos-acute-oral-toxicity-dataset",
+  "description": "A curated dataset for rat acute oral systemic toxicity (LD50) and hazard classifications (EPA and GHS categories) for over 8,000 chemicals. Developed as part of the NICEATM/ICCVAM CATMOS project.",
+  "keywords": ["toxicology", "chemistry", "acute oral toxicity", "LD50", "GHS", "rat"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {
+    "@type": "Organization",
+    "name": "BioBricks.ai"
+  },
+  "distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "name": "data.parquet",
+      "contentUrl": "brick/data.parquet",
+      "encodingFormat": "application/x-parquet"
+    }
+  ],
+  "measurementTechnique": "OECD TG 401/423",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "pLD50",
+      "description": "Negative log of the LD50 value (mol/kg)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "GHS Class",
+      "description": "GHS Hazard Category"
+    }
+  ]
+}

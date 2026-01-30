@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "CATMOS: Acute Oral Toxicity Dataset (NICEATM)",
+  "url": "https://zenodo.org/records/3300664/files/LD50_PublicCollectedData.xlsx?download=1",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "NICEATM",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Kleinstreuer N. et al. (2018). Predictive Models for Acute Oral Systemic Toxicity. Computational Toxicology."
+}
